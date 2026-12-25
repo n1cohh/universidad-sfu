@@ -467,7 +467,7 @@ R`\(P=100-Q\), \(c=10\), dos empresas: \(q=30\) cada una, \(P=40\), ganancia 900
 [[R`Cournot duopoly, \(P=130-Q,\ c=10\). Each firm makes`,['40','60','30','120'],`120/3.`],
 [`Bertrand with identical products and equal constant cost gives`,[R`\(P=MC\)`,'the monopoly price','the Cournot price','no equilibrium price above zero'],`Siempre conviene cortar un centavo.`],
 [`As the number of Cournot firms grows, price`,['approaches marginal cost','approaches the monopoly price','stays constant','rises'],R`\(P=\frac{a+nc}{n+1}\).`],
-[`Cartels are unstable because each member`,['gains by producing more','loses by producing more','faces zero demand','has no costs'],`Dilema del prisionero.`]],
+[`In a one-shot cartel with secret output, each member`,['gains by producing more','loses by producing more','faces zero demand','has no costs'],`Dilema del prisionero.`]],
 [`Dos heladeros en una playa. ¿Dónde se ponen?`,`En el centro, juntos (Hotelling). Si uno se aleja, el otro se queda con más playa. Por eso las gasolineras están una frente a otra.`]),
 M('Bienestar y fallas de mercado','MRSᴬ=MRSᴮ',2,R`<p>Un resultado es <b>Pareto eficiente</b> si nadie mejora sin que otro empeore. Los mercados competitivos llegan ahí, salvo con externalidades, bienes públicos, poder de mercado o información asimétrica.</p>`,
 ['Eficiente no quiere decir justo','Bien público: suma las valuaciones verticalmente','Coase: con derechos claros y negociar gratis, se llega a lo eficiente','Selección adversa: antes del trato. Riesgo moral: después'],
@@ -561,9 +561,6 @@ code('git switch -c nueva-tienda\ngit add .\ngit commit -m "Agrega tienda con pr
 [`A merge conflict means`,['two branches changed the same lines','the repo is corrupted','you lost your work','GitHub is down'],`Elige qué queda y haz commit.`]],
 [`Escribe tres líneas de CV de algo que ya hiciste, con verbo, número y resultado.`,`Formato: "Hice X para Y usando Z; logré N". Si no tienes el número, tu siguiente tarea es medirlo.`])]}
 );
-const GROUPS=['Antes de entrar','Summer 2027','Fall 2027','Spring 2028','Cracked'];
-COURSES.forEach(c=>c.mods.forEach(m=>{if(!m.w)m.w=c.term==='Antes de entrar'?'Primeras dos semanas':c.term==='Cracked'?'Todo el año':c.term}));
-COURSES.sort((a,b)=>GROUPS.indexOf(a.term)-GROUPS.indexOf(b.term));
 // [id, nivel, título, enunciado, código inicial, pruebas, pista]
 const GYM=[
 ['g_suma',0,'Par que suma','<code>par(a, s)</code> devuelve los índices (i, j), con i < j, de dos números que suman s, o None.','def par(a, s):\n    ','assert tuple(par([2,7,11,15],9))==(0,1)\nassert tuple(par([3,2,4],6))==(1,2)\nassert par([1,2],9) is None','Guarda en un dict los números que ya viste.'],
@@ -594,3 +591,6 @@ const ROUTE=[
 ['Fall 2027','Mostrar que puedes con matemática y código a la vez.',['MATH 152, CMPT 125 y MACM 101 con A','50 problemas de código resueltos y entendidos','Entrar a un club de datos, trading o programación','Participar en una competencia: ICPC, Kaggle o un hackathon','Primera versión del CV en una página, revisada por dos personas']],
 ['Spring 2028','Convertir notas en opciones.',['STAT 270 y CMPT 225 con A','Proyecto de datos: pregunta, datos reales, conclusión clara','Averiguar cuándo abren las solicitudes de co-op y pasantías: muchas de quant cierran casi un año antes','Aplicar a programas de primer y segundo año de firmas de trading','30 solicitudes de pasantía, registradas en una hoja']],
 ['Segundo y tercer año','La pasantía que cambia el sueldo.',['Econometría, álgebra lineal, probabilidad avanzada y machine learning','150 problemas de código en total','40 o más en el simulador de cálculo mental, y subiendo','10 entrevistas de práctica en voz alta','Un proyecto cuantitativo con backtest honesto: costos incluidos y datos fuera de muestra','Volver a aplicar aunque te hayan rechazado']]];
+
+// Material extra por módulo; lo llenan los archivos de src/plus/
+const PLUS={};
