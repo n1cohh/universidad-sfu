@@ -14,7 +14,7 @@ const mime=f=>/\.m?js$/.test(f)?'text/javascript':f.endsWith('.css')?'text/css':
 const server=http.createServer((q,s)=>{const f=path.join(ROOT,path.normalize('/'+decodeURIComponent(q.url.split('?')[0])));fs.readFile(f,(e,d)=>{if(e){s.writeHead(404);s.end();return}s.writeHead(200,{'content-type':mime(f),'cache-control':'no-store'});s.end(d)})});
 const local=(dir,after)=>r=>{const f=path.join(LIBS,dir,r.request().url().split(after)[1].split('?')[0]);fs.existsSync(f)?r.fulfill({body:fs.readFileSync(f),contentType:mime(f),headers:{'access-control-allow-origin':'*'}}):r.abort()};
 let browser;
-async function open({w=1200,h=900,state,init}={}){const ctx=await browser.newContext({viewport:{width:w,height:h},reducedMotion:'reduce'});
+async function open({w=1200,h=900,state,init,at}={}){const ctx=await browser.newContext({viewport:{width:w,height:h},reducedMotion:'reduce'});if(at)await ctx.clock.setFixedTime(new Date(at));
  if(LIBS){await ctx.route(/cdnjs\.cloudflare\.com\/ajax\/libs\/KaTeX\/[^/]+\//,local('katex/dist',/KaTeX\/[^/]+\//));await ctx.route(/cdn\.jsdelivr\.net\/pyodide\/[^/]+\/full\//,local('pyodide','/full/'))}
  await ctx.route(/fonts\.(googleapis|gstatic)\.com|youtube|ytimg/,r=>r.abort());
  if(state!==undefined)await ctx.addInitScript(([k,v])=>{if(!sessionStorage.getItem('seeded')){sessionStorage.setItem('seeded','1');localStorage.setItem(k,v)}},[KEY,typeof state==='string'?state:JSON.stringify(state)]);
@@ -110,7 +110,8 @@ async 'diagnóstico: resultado por módulo y efecto en el plan'(){
  const d=(await S()).diag;ok(d&&Object.keys(d.per).length>=20,'guarda el resultado por módulo');ok(await page.$('.rows'),'barras por curso');ok(/Puntos débiles/.test(await page.textContent('#view')),'lista de puntos débiles');
  ok(await page.$('.rev'),'revisión al terminar');eq(errs,[],'errores');await ctx.close()},
 async 'plan: determinista, cambia con las horas y avisa si no alcanza'(){
- const{ctx,page,errs,go,S}=await open();await go('plan');const wk=()=>page.$eval('.wk',e=>e.textContent);const a=await wk();await page.reload();await page.waitForSelector('.wk');eq(await wk(),a,'el mismo plan al recargar');
+ // lunes fijo: el domingo es día libre y no hay tareas que pulsar
+ const{ctx,page,errs,go,S}=await open({at:'2026-12-28T15:00:00Z'});await go('plan');const wk=()=>page.$eval('.wk',e=>e.textContent);const a=await wk();await page.reload();await page.waitForSelector('.wk');eq(await wk(),a,'el mismo plan al recargar');
  ok((await page.$$('.wk article')).length===7,'semana de 7 días');eq(await page.inputValue('#pt'),'2027-05-10','fecha estimada del término');ok(/estimada/i.test(await page.textContent('#pth')),'la fecha dice que es estimada');
  await page.fill('#ph','2');await page.dispatchEvent('#ph','change');await page.waitForSelector('#puse');ok(/no llegas/.test(await page.textContent('.note.warn')),'avisa que no alcanza');
  await page.click('#puse');const h=(await S()).plan.h;ok(h>2,'usa las horas necesarias: '+h);ok(/Vas a tiempo/.test(await page.textContent('#view')),'con esas horas alcanza');

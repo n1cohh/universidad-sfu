@@ -10,6 +10,12 @@ App de estudio en una sola página: 14 cursos y 108 módulos, desde precálculo 
 
 El progreso se guarda solo en tu navegador.
 
+## Segundo cerebro
+
+En `cerebro/` hay un cuaderno de notas conectadas, con estilo de vidrio: 138 notas ilustradas sobre los mejores recursos de cada tema, grafo, buscador, diario, apuntes propios y exportación a una bóveda de Obsidian. Lo que escribes se guarda solo en tu navegador; haz copias desde Ajustes.
+
+Las notas están en `src/cerebro/notas/` y siguen `tools/CONTRATO_NOTAS.md`. Se revisan con `node tools/notas.js` y la página se prueba con `node tools/e2e_cerebro.js`.
+
 ## Usarla en tu computadora
 
 ```bash
