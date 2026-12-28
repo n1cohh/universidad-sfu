@@ -9,7 +9,7 @@ NOTAS.push({
 ## Orden recomendado
 
 1. **Ten la ayuda lista antes de necesitarla.** [[calculus-workshop]] para cálculo y [[ayuda-gratis|el resto de la ayuda gratuita]] para programación, estadística y estudio. Aprende a usar [[office-hours]].
-2. **Arma bien el horario.** Compara secciones en [[sfucourses]], mira la dispersión de notas en [[coursediggers]] y decide con [[elegir-profesor]].
+2. **Arma bien el horario.** Descuenta lo que ya te da el IB ([[creditos-ib]]). Compara secciones en [[sfucourses]], mira la dispersión de notas en [[coursediggers]] y decide con [[elegir-profesor]].
 3. **Activa la biblioteca.** Primero [[oreilly-sfu]], después [[biblioteca-sfu|salas, software y cursos]].
 4. **Entra a una sola sociedad estudiantil.** Están todas en [[sociedades-sfu]].
 5. **Haz algo que se pueda enseñar.** Un [[hackathons-sfu|hackathon]] en el primer año, y una de las [[competencias-sfu]] cuando tengas base.
@@ -55,7 +55,7 @@ Ojo con el nombre: MATH 154, 155, 157 y 158 van a otro taller, el *Applied Calcu
 3. Pregunta por el paso, no por la respuesta: "¿por qué aquí se usa la regla de la cadena?".
 4. Dos días después rehaz el problema en una hoja en blanco, mezclado con otros temas.
 
-El paso 4 es el que mueve la nota. En un ensayo con 54 clases de séptimo grado, [[practica-intercalada|practicar temas mezclados]] dio 61% contra 38% en un examen sorpresa. No es cálculo, pero el mecanismo (elegir qué método usar) es el mismo que te piden en MATH 151.
+El paso 4 es el que mueve la nota. En un ensayo con 54 clases de séptimo grado, [[practica-intercalada|practicar temas mezclados]] dio 61% contra 38% en un examen sorpresa. No es cálculo, pero el mecanismo (elegir qué método usar) es el mismo que te piden en MATH 150.
 
 ## Para quién no
 
@@ -72,7 +72,7 @@ NOTAS.push({
  tags:["tutoria","gratis","habitos"],
  r:R`Qué servicio atiende cada curso, para no pagar un tutor antes de tiempo.`,
  mods:["c0","s0","k0"],
- svg:R`<svg viewBox="0 0 320 200" role="img" aria-label="Cada curso conectado con su servicio de ayuda gratuita en SFU"><text x="62" y="22" font-size="12" fill="#fff" text-anchor="middle">Tienes dudas de</text><text x="236" y="22" font-size="12" fill="#fff" text-anchor="middle">Ve a</text><path d="M112 48C134 48 134 48 158 48" fill="none" stroke="#8ec5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="112" cy="48" r="4" fill="#8ec5ff"/><circle cx="160" cy="48" r="4" fill="#8ec5ff"/><rect x="12" y="34" width="98" height="28" rx="10" fill="url(#g-azul)" stroke="#fff" stroke-opacity=".6"/><text x="61" y="52.7" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">MATH 151</text><rect x="164" y="34" width="144" height="28" rx="10" fill="url(#g-cristal)" stroke="#fff" stroke-opacity=".6"/><text x="236" y="52.7" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">AQ 4110</text><path d="M112 88C134 88 134 88 158 88" fill="none" stroke="#d3b5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="112" cy="88" r="4" fill="#d3b5ff"/><circle cx="160" cy="88" r="4" fill="#d3b5ff"/><rect x="12" y="74" width="98" height="28" rx="10" fill="url(#g-lila)" stroke="#fff" stroke-opacity=".6"/><text x="61" y="92.7" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">CMPT 120</text><rect x="164" y="74" width="144" height="28" rx="10" fill="url(#g-cristal)" stroke="#fff" stroke-opacity=".6"/><text x="236" y="92.7" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">CS Peer Tutoring</text><path d="M112 128C134 128 134 128 158 128" fill="none" stroke="#a8f0c0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="112" cy="128" r="4" fill="#a8f0c0"/><circle cx="160" cy="128" r="4" fill="#a8f0c0"/><rect x="12" y="114" width="98" height="28" rx="10" fill="url(#g-menta)" stroke="#fff" stroke-opacity=".6"/><text x="61" y="132.7" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">STAT 270</text><rect x="164" y="114" width="144" height="28" rx="10" fill="url(#g-cristal)" stroke="#fff" stroke-opacity=".6"/><text x="236" y="132.7" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">WMC 2820</text><path d="M112 168C134 168 134 168 158 168" fill="none" stroke="#ffd08a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="112" cy="168" r="4" fill="#ffd08a"/><circle cx="160" cy="168" r="4" fill="#ffd08a"/><rect x="12" y="154" width="98" height="28" rx="10" fill="url(#g-ambar)" stroke="#fff" stroke-opacity=".6"/><text x="61" y="172.7" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">Estudiar</text><rect x="164" y="154" width="144" height="28" rx="10" fill="url(#g-cristal)" stroke="#fff" stroke-opacity=".6"/><text x="236" y="172.7" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">Learning Commons</text></svg>`,
+ svg:R`<svg viewBox="0 0 320 200" role="img" aria-label="Cada curso conectado con su servicio de ayuda gratuita en SFU"><text x="62" y="22" font-size="12" fill="#fff" text-anchor="middle">Tienes dudas de</text><text x="236" y="22" font-size="12" fill="#fff" text-anchor="middle">Ve a</text><path d="M112 48C134 48 134 48 158 48" fill="none" stroke="#8ec5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="112" cy="48" r="4" fill="#8ec5ff"/><circle cx="160" cy="48" r="4" fill="#8ec5ff"/><rect x="12" y="34" width="98" height="28" rx="10" fill="url(#g-azul)" stroke="#fff" stroke-opacity=".6"/><text x="61" y="52.7" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">MATH 150</text><rect x="164" y="34" width="144" height="28" rx="10" fill="url(#g-cristal)" stroke="#fff" stroke-opacity=".6"/><text x="236" y="52.7" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">AQ 4110</text><path d="M112 88C134 88 134 88 158 88" fill="none" stroke="#d3b5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="112" cy="88" r="4" fill="#d3b5ff"/><circle cx="160" cy="88" r="4" fill="#d3b5ff"/><rect x="12" y="74" width="98" height="28" rx="10" fill="url(#g-lila)" stroke="#fff" stroke-opacity=".6"/><text x="61" y="92.7" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">CMPT 120</text><rect x="164" y="74" width="144" height="28" rx="10" fill="url(#g-cristal)" stroke="#fff" stroke-opacity=".6"/><text x="236" y="92.7" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">CS Peer Tutoring</text><path d="M112 128C134 128 134 128 158 128" fill="none" stroke="#a8f0c0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="112" cy="128" r="4" fill="#a8f0c0"/><circle cx="160" cy="128" r="4" fill="#a8f0c0"/><rect x="12" y="114" width="98" height="28" rx="10" fill="url(#g-menta)" stroke="#fff" stroke-opacity=".6"/><text x="61" y="132.7" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">STAT 270</text><rect x="164" y="114" width="144" height="28" rx="10" fill="url(#g-cristal)" stroke="#fff" stroke-opacity=".6"/><text x="236" y="132.7" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">WMC 2820</text><path d="M112 168C134 168 134 168 158 168" fill="none" stroke="#ffd08a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="112" cy="168" r="4" fill="#ffd08a"/><circle cx="160" cy="168" r="4" fill="#ffd08a"/><rect x="12" y="154" width="98" height="28" rx="10" fill="url(#g-ambar)" stroke="#fff" stroke-opacity=".6"/><text x="61" y="172.7" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">Estudiar</text><rect x="164" y="154" width="144" height="28" rx="10" fill="url(#g-cristal)" stroke="#fff" stroke-opacity=".6"/><text x="236" y="172.7" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">Learning Commons</text></svg>`,
  md:R`SFU tiene varios servicios pequeños y separados. La confusión habitual es ir al equivocado: el Student Learning Commons no te resuelve cálculo, y el taller de cálculo no te enseña a organizarte.
 
 | Curso o problema | Dónde | Cómo |
@@ -185,7 +185,7 @@ NOTAS.push({
  r:R`Explorador de cursos y armador de horarios sin choques, hecho por un estudiante de SFU.`,
  url:"https://github.com/brianrahadi/sfucourses",precio:"Gratis",nivel:"Desde cero",
  mods:[],
- svg:R`<svg viewBox="0 0 320 200" role="img" aria-label="Horario semanal sin choques y grafo de prerrequisitos de MATH 151 a CMPT 225"><rect x="12" y="16" width="160" height="150" rx="14" fill="url(#g-cristal)" stroke="#fff" stroke-opacity=".5"/><text x="32" y="33" font-size="12" fill="#fff" text-anchor="middle">L</text><text x="62" y="33" font-size="12" fill="#fff" text-anchor="middle">M</text><text x="92" y="33" font-size="12" fill="#fff" text-anchor="middle">M</text><text x="122" y="33" font-size="12" fill="#fff" text-anchor="middle">J</text><text x="152" y="33" font-size="12" fill="#fff" text-anchor="middle">V</text><path d="M47 40v118M77 40v118M107 40v118M137 40v118" fill="none" stroke="#fff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".25"/><rect x="19" y="44" width="26" height="24" rx="6" fill="url(#g-azul)" stroke="#fff" stroke-opacity=".6"/><rect x="79" y="44" width="26" height="24" rx="6" fill="url(#g-azul)" stroke="#fff" stroke-opacity=".6"/><rect x="139" y="44" width="26" height="24" rx="6" fill="url(#g-azul)" stroke="#fff" stroke-opacity=".6"/><rect x="49" y="72" width="26" height="24" rx="6" fill="url(#g-lila)" stroke="#fff" stroke-opacity=".6"/><rect x="109" y="72" width="26" height="24" rx="6" fill="url(#g-lila)" stroke="#fff" stroke-opacity=".6"/><rect x="19" y="104" width="26" height="24" rx="6" fill="url(#g-menta)" stroke="#fff" stroke-opacity=".6"/><rect x="79" y="104" width="26" height="24" rx="6" fill="url(#g-menta)" stroke="#fff" stroke-opacity=".6"/><g class="late"><rect x="109" y="122" width="26" height="30" rx="6" fill="url(#g-ambar)" stroke="#fff" stroke-opacity=".6"/></g><text x="92" y="186" font-size="12" fill="#fff" text-anchor="middle">Sin choques</text><path d="M248 46L212 96M248 46L282 96M212 118L246 142M282 118L250 142" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".7"/><rect x="206" y="22" width="84" height="26" rx="10" fill="url(#g-azul)" stroke="#fff" stroke-opacity=".6"/><text x="248" y="39.3" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">CMPT 120</text><rect x="182" y="94" width="62" height="26" rx="10" fill="url(#g-lila)" stroke="#fff" stroke-opacity=".6"/><text x="213" y="111.3" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">MACM</text><rect x="252" y="94" width="58" height="26" rx="10" fill="url(#g-lila)" stroke="#fff" stroke-opacity=".6"/><text x="281" y="111.3" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">125</text><rect x="206" y="140" width="84" height="26" rx="10" fill="url(#g-menta)" stroke="#fff" stroke-opacity=".6"/><text x="248" y="157.3" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">CMPT 225</text><text x="248" y="186" font-size="12" fill="#fff" text-anchor="middle">Qué abre qué</text></svg>`,
+ svg:R`<svg viewBox="0 0 320 200" role="img" aria-label="Horario semanal sin choques y grafo de prerrequisitos de CMPT 125 y MACM 101 a CMPT 225"><rect x="12" y="16" width="160" height="150" rx="14" fill="url(#g-cristal)" stroke="#fff" stroke-opacity=".5"/><text x="32" y="33" font-size="12" fill="#fff" text-anchor="middle">L</text><text x="62" y="33" font-size="12" fill="#fff" text-anchor="middle">M</text><text x="92" y="33" font-size="12" fill="#fff" text-anchor="middle">M</text><text x="122" y="33" font-size="12" fill="#fff" text-anchor="middle">J</text><text x="152" y="33" font-size="12" fill="#fff" text-anchor="middle">V</text><path d="M47 40v118M77 40v118M107 40v118M137 40v118" fill="none" stroke="#fff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".25"/><rect x="19" y="44" width="26" height="24" rx="6" fill="url(#g-azul)" stroke="#fff" stroke-opacity=".6"/><rect x="79" y="44" width="26" height="24" rx="6" fill="url(#g-azul)" stroke="#fff" stroke-opacity=".6"/><rect x="139" y="44" width="26" height="24" rx="6" fill="url(#g-azul)" stroke="#fff" stroke-opacity=".6"/><rect x="49" y="72" width="26" height="24" rx="6" fill="url(#g-lila)" stroke="#fff" stroke-opacity=".6"/><rect x="109" y="72" width="26" height="24" rx="6" fill="url(#g-lila)" stroke="#fff" stroke-opacity=".6"/><rect x="19" y="104" width="26" height="24" rx="6" fill="url(#g-menta)" stroke="#fff" stroke-opacity=".6"/><rect x="79" y="104" width="26" height="24" rx="6" fill="url(#g-menta)" stroke="#fff" stroke-opacity=".6"/><g class="late"><rect x="109" y="122" width="26" height="30" rx="6" fill="url(#g-ambar)" stroke="#fff" stroke-opacity=".6"/></g><text x="92" y="186" font-size="12" fill="#fff" text-anchor="middle">Sin choques</text><path d="M248 46L212 96M248 46L282 96M212 118L246 142M282 118L250 142" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".7"/><rect x="206" y="22" width="84" height="26" rx="10" fill="url(#g-azul)" stroke="#fff" stroke-opacity=".6"/><text x="248" y="39.3" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">CMPT 120</text><rect x="182" y="94" width="62" height="26" rx="10" fill="url(#g-lila)" stroke="#fff" stroke-opacity=".6"/><text x="213" y="111.3" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">MACM</text><rect x="252" y="94" width="58" height="26" rx="10" fill="url(#g-lila)" stroke="#fff" stroke-opacity=".6"/><text x="281" y="111.3" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">125</text><rect x="206" y="140" width="84" height="26" rx="10" fill="url(#g-menta)" stroke="#fff" stroke-opacity=".6"/><text x="248" y="157.3" font-size="12" fill="#fff" text-anchor="middle" font-weight="600">CMPT 225</text><text x="248" y="186" font-size="12" fill="#fff" text-anchor="middle">Qué abre qué</text></svg>`,
  md:R`Es la herramienta de horarios que yo abriría primero. La hizo Brian Rahadi, su código es abierto (licencia MIT) y saca los datos del sistema de *course outlines* de SFU. No es un sitio oficial.
 
 ## Qué trae
@@ -272,7 +272,7 @@ El dibujo es un esquema de la primera idea, no los datos originales.
 5. **La primera semana.** Asiste a dos secciones si caben y cambia dentro del plazo sin marca. Para Spring 2027 ese plazo era el 18 de enero.
 
 > [!idea] Regla para tu carrera
-> En cursos que sostienen a otros (MATH 151, CMPT 120, ECON 201) elige al que exige y explica. En optativas sueltas, elige el horario que te deje dormir.
+> En cursos que sostienen a otros (MATH 150, CMPT 120, ECON 201) elige al que exige y explica. En optativas sueltas, elige el horario que te deje dormir.
 
 Si solo hay una sección, no hay nada que elegir: apóyate en [[office-hours]] y [[ayuda-gratis]]. Leer estas cifras con cuidado es lo que enseñan [[sesgo-omitido]] y [[simpson]].`,
  fuentes:[
@@ -376,7 +376,7 @@ NOTAS.push({
 
 Los dos piden 120 unidades y comparten el núcleo de economía. El BSc agrega, según la propuesta que llegó al Senado en 2025 y el calendario de Fall 2026:
 
-- **Cuatro cursos de matemáticas:** tres de cálculo y uno de álgebra lineal (MATH 151, 152, 251 y uno entre 232 y 240).
+- **Cuatro cursos de matemáticas:** tres de cálculo y uno de álgebra lineal (MATH 150 o 151, después 152, 251 y uno entre 232 y 240).
 - **Estadística:** STAT 270 o sustituto.
 - **Dos de computación:** CMPT 120 y CMPT 125, o sustitutos.
 - Economía computacional (ECON 332) y econometría en la parte superior.
@@ -387,12 +387,12 @@ Para declararlo, el calendario de Fall 2026 pide 30 unidades, ECON 201 con C- o 
 
 ## Cómo decidir
 
-- **BSc** si MATH 151 te resulta exigente pero te gusta. Quien ya hace MATH 151, 152 y CMPT 120 y 125 lleva buena parte del camino.
+- **BSc** si MATH 150 te resulta exigente pero te gusta. Quien ya hace MATH 150, 152 y CMPT 120 y 125 lleva buena parte del camino.
 - **BA con concentración en Economic Data Analysis** si quieres datos sin toda la matemática. Pide seis cursos, cuatro de ellos ECON.
 - **BA con minor** en Statistics o Computing si te interesa otro perfil.
 
 > [!tip] No hace falta decidir hoy
-> El primer año es casi igual si tomas MATH 151 en vez de MATH 157. Esa sola elección mantiene abiertas las dos puertas.
+> El primer año es casi igual si tomas MATH 150 o 151 en vez de MATH 157. Esa sola elección mantiene abiertas las dos puertas.
 
 El calendario de Fall 2026 acepta MATH 232 o MATH 240. Si te atrae la prueba más que la cuenta, prepárate para la 240 con [[ruta-algebra-lineal]]; ante la duda, llévala escrita al asesor, como en [[office-hours]].
 
@@ -604,14 +604,15 @@ Planea junto con [[econ-ba-o-bsc]] y revisa prerrequisitos en [[sfucourses]].`,
 NOTAS.push({
  id:"plan-primer-termino",t:R`Tu primer término, semana a semana`,tipo:"plan",area:'sfu',
  tags:["plan","habitos","primer-ano"],
- r:R`Trece semanas con MATH 151, CMPT 120 y ECON 103, y una tarea concreta en cada etapa.`,
+ r:R`Trece semanas con cálculo, programación y economía, y una tarea concreta en cada etapa.`,
  mods:["m0","c0","e0"],
  svg:R`<svg viewBox="0 0 320 200" role="img" aria-label="Trece semanas con tres etapas: montar rutinas, primeros parciales y cierre; el esfuerzo se mantiene parejo"><rect x="19" y="96" width="18" height="44" rx="6" fill="url(#g-azul)" stroke="#fff" stroke-opacity=".6"/><text x="28" y="156" font-size="12" fill="#fff" text-anchor="middle">1</text><rect x="41" y="96" width="18" height="44" rx="6" fill="url(#g-azul)" stroke="#fff" stroke-opacity=".6"/><rect x="63" y="82" width="18" height="58" rx="6" fill="url(#g-lila)" stroke="#fff" stroke-opacity=".6"/><text x="72" y="156" font-size="12" fill="#fff" text-anchor="middle">3</text><rect x="85" y="82" width="18" height="58" rx="6" fill="url(#g-lila)" stroke="#fff" stroke-opacity=".6"/><rect x="107" y="82" width="18" height="58" rx="6" fill="url(#g-lila)" stroke="#fff" stroke-opacity=".6"/><text x="116" y="156" font-size="12" fill="#fff" text-anchor="middle">5</text><rect x="129" y="82" width="18" height="58" rx="6" fill="url(#g-lila)" stroke="#fff" stroke-opacity=".6"/><rect x="151" y="82" width="18" height="58" rx="6" fill="url(#g-lila)" stroke="#fff" stroke-opacity=".6"/><text x="160" y="156" font-size="12" fill="#fff" text-anchor="middle">7</text><rect x="173" y="82" width="18" height="58" rx="6" fill="url(#g-lila)" stroke="#fff" stroke-opacity=".6"/><rect x="195" y="70" width="18" height="70" rx="6" fill="url(#g-menta)" stroke="#fff" stroke-opacity=".6"/><text x="204" y="156" font-size="12" fill="#fff" text-anchor="middle">9</text><rect x="217" y="70" width="18" height="70" rx="6" fill="url(#g-menta)" stroke="#fff" stroke-opacity=".6"/><rect x="239" y="70" width="18" height="70" rx="6" fill="url(#g-menta)" stroke="#fff" stroke-opacity=".6"/><text x="248" y="156" font-size="12" fill="#fff" text-anchor="middle">11</text><rect x="261" y="70" width="18" height="70" rx="6" fill="url(#g-menta)" stroke="#fff" stroke-opacity=".6"/><rect x="283" y="70" width="18" height="70" rx="6" fill="url(#g-menta)" stroke="#fff" stroke-opacity=".6"/><text x="292" y="156" font-size="12" fill="#fff" text-anchor="middle">13</text><path d="M28 130H226C270 130 270 90 292 32" fill="none" stroke="#ff9fb8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="270" y="34" font-size="13" fill="#fff" text-anchor="end">Dejarlo para el final</text><text x="39" y="180" font-size="12" fill="#fff" text-anchor="middle">Montar</text><text x="138" y="180" font-size="12" fill="#fff" text-anchor="middle">Rutina y parciales</text><text x="248" y="180" font-size="12" fill="#fff" text-anchor="middle">Cierre</text></svg>`,
- md:R`Pensado para un término con MATH 151, CMPT 120 y ECON 103. Cambia los cursos si hace falta; la estructura aguanta. La cuenta base: unas 10 horas por curso a la semana, clase incluida.
+ md:R`Pensado para un término con MATH 150, CMPT 120 y un curso de economía. En Summer 2027 ese curso es ECON 105: el horario publicado de ECON 103 choca con CMPT 120 (visto el 28 de diciembre de 2026). El IB también cuenta: mira [[creditos-ib]]. La cuenta base: unas 10 horas por curso a la semana, clase incluida.
 
 ## Antes de empezar
 
 - [ ] Horario armado en [[sfucourses]] con plan B
+- [ ] Listo para el test diagnóstico de MATH 150, que es la primera semana
 - [ ] Cuenta de [[oreilly-sfu]] activa
 - [ ] Fechas de todos los parciales en un solo calendario
 
@@ -651,4 +652,39 @@ Para el método de estudio, [[plan-semanal]].`,
  fuentes:[
   ["Workshops, SFU Math","https://www.sfu.ca/math/undergraduate/workshops.html","Los talleres abren en la segunda semana"],
   ["Rohrer y otros (2019)","https://www.gwern.net/doc/psychology/spaced-repetition/2019-rohrer.pdf","Apoya rehacer problemas mezclados"]]
+});
+
+NOTAS.push({
+ id:"creditos-ib",t:R`Lo que vale tu diploma IB en SFU`,tipo:"concepto",area:'sfu',tags:["ib","creditos","primer-ano"],
+ r:R`El diploma completo da 30 créditos, un año. Qué curso cubre cada materia y cuáles no debes repetir.`,
+ mods:[],
+ svg:R`<svg viewBox="0 0 320 200" role="img" aria-label="Cuatro bloques de 30 créditos forman los 120 de la carrera; el diploma IB cubre el primero"><text x="160" y="36" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">120 créditos para graduarte</text><rect x="24" y="58" width="62" height="70" rx="12" fill="url(#g-menta)" stroke="#fff" stroke-opacity="0.9"/><text x="55" y="90" font-size="18" font-weight="650" fill="#fff" text-anchor="middle">30</text><text x="55" y="110" font-size="12" fill="#fff" text-anchor="middle">IB</text><rect x="94" y="58" width="62" height="70" rx="12" fill="url(#g-cristal)" stroke="#fff" stroke-opacity="0.4"/><text x="125" y="90" font-size="18" font-weight="650" fill="#fff" text-anchor="middle">30</text><text x="125" y="110" font-size="12" fill="#fff" text-anchor="middle">año 2</text><rect x="164" y="58" width="62" height="70" rx="12" fill="url(#g-cristal)" stroke="#fff" stroke-opacity="0.4"/><text x="195" y="90" font-size="18" font-weight="650" fill="#fff" text-anchor="middle">30</text><text x="195" y="110" font-size="12" fill="#fff" text-anchor="middle">año 3</text><rect x="234" y="58" width="62" height="70" rx="12" fill="url(#g-cristal)" stroke="#fff" stroke-opacity="0.4"/><text x="265" y="90" font-size="18" font-weight="650" fill="#fff" text-anchor="middle">30</text><text x="265" y="110" font-size="12" fill="#fff" text-anchor="middle">año 4</text><path d="M55 136v14h90" fill="none" stroke="#a8f0c0" stroke-width="2" stroke-linecap="round"/><text x="152" y="154" font-size="12" fill="#fff">lo cubre el diploma completo</text><text x="160" y="182" font-size="12" fill="#fff" text-anchor="middle">Math SL no reemplaza cálculo</text></svg>`,
+ md:R`SFU da **30 créditos** por el diploma IB completo, y la carrera pide 120. Cuentan las materias HL y SL con 4 o más. Sin el diploma, solo las HL con 5 o más. Leí la página oficial completa el 28 de diciembre de 2026.
+
+| Materia | Lo que da |
+|---|---|
+| English A HL | ENGL 111 y ENGL 1XX (6), o la versión de World Literature |
+| Historia HL | HIST 225 y HIST 1XX (6) |
+| Otra lengua HL | 6 créditos generales |
+| Economía HL | ECON 103 y ECON 105 (8) |
+| Física HL | PHYS 101 y 102 (6) |
+| Math AA HL con 6 o más | MATH 151 y 152 (6) |
+| Theory of Knowledge | PHIL 1XX (6) |
+| Cada materia SL transferible | 3 créditos generales |
+
+"1XX" significa crédito general de primer año: suma para graduarte, pero no reemplaza un curso concreto.
+
+> [!ojo] Tres errores caros
+> - Matricularte en un curso que ya tienes acreditado. No suma dos veces.
+> - Creer que Math SL te salva de cálculo. No lo hace: MATH 150 sigue en tu primer ciclo.
+> - Usar el año ganado para correr. Rinde más en cursos difíciles, un [[coop-artes|co-op]] o un [[intercambio-sfu|intercambio]].
+
+## Qué hacer con el espacio
+
+1. Mete matemática y código antes: [[ruta-algebra-lineal]] y [[mapa-codigo]].
+2. Mira si te alcanza para el BSc en [[econ-ba-o-bsc]].
+3. Lleva tu caso escrito a un asesor, como en [[office-hours]], cuando salga la evaluación oficial.
+
+La app de estudio tiene una calculadora en **Cursos, Tu primer ciclo**: pones tus notas y ves la cuenta. Para armar las semanas, [[plan-primer-termino]].`,
+ fuentes:[["International Baccalaureate, SFU Admission","https://www.sfu.ca/students/admission/admission-requirements/international-baccalaureate.html","30 créditos por el diploma, tabla por materia y nota mínima; página leída completa"],["Economics Major, BA, calendario de Spring 2027","https://www.sfu.ca/students/calendar/2027/spring/programs/economics/major/bachelor-of-arts.html","La carrera pide 120 créditos"],["MATH 150, calendario de Spring 2027","https://www.sfu.ca/students/calendar/2027/spring/courses/math/150.html","Temas, requisito de B+ y relación con MATH 151"]]
 });

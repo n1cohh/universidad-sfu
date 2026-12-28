@@ -5,7 +5,7 @@ src = Path(__file__).parent / "src"
 subprocess.run(["node", str(Path(__file__).parent / "tools" / "enlaces.js")], check=True)  # módulo -> notas relacionadas
 files = [src / "data.js", src / "data2.js", *sorted((src / "plus").glob("*.js"))]
 files += [p for p in (src / "gym2.js", src / "labs.js") if p.exists()]
-files += [src / "final.js", src / "cerebro" / "enlaces.js", src / "app.js"]
+files += [src / "final.js", src / "cerebro" / "enlaces.js", src / "ciclo.js", src / "app.js"]
 page = (src / "shell.html").read_text(encoding="utf-8")
 code = "\n".join(p.read_text(encoding="utf-8") for p in files)
 assert "/*APP*/" in page and "</script" not in code

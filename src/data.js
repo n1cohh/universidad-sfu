@@ -6,7 +6,7 @@ TP='https://greenteapress.com/wp/think-python-3rd-edition/',OSM='https://opensta
 const CS50P='https://www.youtube.com/playlist?list=PLhQjrBD2T3817j24-GogXmWqO5Q5vYy0V',PL1='https://www.youtube.com/playlist?list=PLD7F5E25BF583F56B';
 const code=s=>'<pre>'+s.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</pre>';
 const COURSES=[
-{id:'m',code:'MATH 151',name:'Cálculo I',term:'Summer 2027',c:'#8aa4ff',mods:[
+{id:'m',code:'MATH 150',name:'Cálculo I',term:'Summer 2027',c:'#8aa4ff',l:[['Descripción oficial de SFU','https://www.sfu.ca/students/calendar/2027/spring/courses/math/150.html'],['Temario de Summer 2026','https://www.sfu.ca/outlines.html?2026/summer/math/150/d100']],mods:[
 {t:'Funciones, exponenciales y logaritmos',g:'ln x',r:0,w:'28 dic a 10 ene',
 s:R`<p>Todo el curso asume que esto sale sin pensar. Una <b>función</b> asigna una sola salida a cada entrada. Su <b>inversa</b> (inverse) deshace el proceso y solo existe si la función es uno a uno.</p><p>El logaritmo responde "¿a qué exponente?": \(\ln x=y\) significa \(e^y=x\). Por eso solo acepta números positivos, y por eso hay que revisar cada solución al final.</p>`,
 k:[R`\(\ln(ab)=\ln a+\ln b\), \(\ln(a^n)=n\ln a\)`,R`\(\sin^2x+\cos^2x=1\), \(\sin 2x=2\sin x\cos x\)`,R`Dominio: no dividir entre 0, no raíz par de negativos, no log de \(\le 0\)`,R`Inversa: cambia \(x\) por \(y\) y despeja`],

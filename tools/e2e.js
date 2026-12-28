@@ -167,6 +167,12 @@ async 'sin almacenamiento y dentro de un iframe aislado, la app funciona'(){
  await go('inicio');ok(await page.$('.hero'),'carga sin localStorage');await go('m1');await page.click('#sn');await go('datos');ok(/no está guardando/.test(await page.textContent('#view')),'avisa que no guarda');eq(errs,[],'errores sin almacenamiento');await ctx.close();
  const b=await open();await b.page.setContent(`<iframe sandbox="allow-scripts" src="${URL}#m1" style="width:1000px;height:800px"></iframe>`);const f=b.page.frames()[1];await f.waitForSelector('#panel > *');
  await f.click('#t-vid');ok(!(await f.$('#panel iframe')),'no incrusta videos dentro de un marco');ok(await f.$('#panel .vcard'),'muestra enlaces a los videos');eq(b.errs,[],'errores en el iframe');await b.ctx.close()},
+async 'primer ciclo: créditos del IB, enlace para cargar notas y MATH 150'(){
+ const{ctx,page,errs,go,S}=await open();await go('cursos');ok(/MATH 150/.test(await page.textContent('#view'))&&!/MATH 151/.test(await page.textContent('#view')),'el curso es MATH 150');await page.click('a.note[href="#ciclo"]');await page.waitForSelector('#iba');
+ await page.click('#iba');await page.selectOption('#ibk0','ec');await page.selectOption('#ibg0','6');ok(/No te matricules en ECON 103, ECON 105/.test(await page.textContent('#ibo')),'avisa lo que no hay que repetir');
+ await page.uncheck('#ibd');ok(/^8/.test((await page.textContent('#ibo .stat')).trim()),'sin diploma suma solo HL');await page.click('[data-ibx="0"]');eq((await S()).ib.r.length,0,'se quita');
+ await go('ciclo&ib=ecH7.maH6.fiS4.abS3.zzH9&d=1');await page.waitForSelector('#ibk3');eq(await page.evaluate(()=>location.hash),'#ciclo','el enlace se limpia');const o=await page.textContent('#ibo');ok(/MATH 151 \(3\) y MATH 152/.test(o)&&/suma 23/.test(o)&&/98%/.test(o),'cálculo del enlace: '+o.slice(0,200));
+ await page.reload();await page.waitForSelector('#ibk3');for(const w of [1200,380]){await page.setViewportSize({width:w,height:800});ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'sin desborde a '+w)}eq(errs,[],'errores');await ctx.close()},
 async 'tamaño del texto y lectura'(){
  const{ctx,page,errs,go,S}=await open();await go('m1');const base=await page.$eval('#panel p',e=>parseFloat(getComputedStyle(e).fontSize));ok(base>=16,'texto de lectura de 16 px o más: '+base);
  await page.click('#aa');const big=await page.$eval('#panel p',e=>parseFloat(getComputedStyle(e).fontSize));ok(big>base,'el botón agranda el texto');eq((await S()).fs,1,'se guarda');

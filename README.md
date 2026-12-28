@@ -6,13 +6,14 @@ App de estudio en una sola página: 14 cursos y 108 módulos, desde precálculo 
 - 1702 preguntas escritas, exámenes con reloj y problemas de desarrollo
 - Plan día por día, tarjetas con repaso espaciado y cuaderno de errores
 - 71 problemas de Python y 30 de SQL que se corrigen en el navegador (Pyodide)
+- Página "Tu primer ciclo": horario publicado y calculadora de créditos del IB
 - 12 proyectos de portafolio y 10 entrevistas de práctica
 
 El progreso se guarda solo en tu navegador.
 
 ## Segundo cerebro
 
-En `cerebro/` hay un cuaderno de notas conectadas, con estilo de vidrio: 138 notas ilustradas sobre los mejores recursos de cada tema, grafo, buscador, diario, apuntes propios y exportación a una bóveda de Obsidian. Lo que escribes se guarda solo en tu navegador; haz copias desde Ajustes.
+En `cerebro/` hay un cuaderno de notas conectadas, con estilo de vidrio: 139 notas ilustradas sobre los mejores recursos de cada tema, grafo, buscador, diario, apuntes propios y exportación a una bóveda de Obsidian. Lo que escribes se guarda solo en tu navegador; haz copias desde Ajustes.
 
 Las notas están en `src/cerebro/notas/` y siguen `tools/CONTRATO_NOTAS.md`. Se revisan con `node tools/notas.js` y la página se prueba con `node tools/e2e_cerebro.js`.
 
