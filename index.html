@@ -305,8 +305,8 @@ q:[['Maximum elements checked by binary search on 1000 sorted items:',['10','500
 c:['¿Complejidad de <code>while n > 1: n = n // 3</code>?','O(log n). La base del logaritmo solo cambia una constante, así que da igual dividir entre 2 o entre 3.'],
 p:['buscar','Escribe <code>buscar(L, x)</code> con búsqueda binaria: devuelve el índice de x en la lista ordenada L, o −1.','def buscar(L, x):\n    pass\n','assert buscar([1,3,5,7],7)==3\nassert buscar([1,3,5,7],1)==0\nassert buscar([1,3,5,7],4)==-1\nassert buscar([],1)==-1\nassert buscar(list(range(100000)),77777)==77777']}
 ]},
-{id:'e',code:'ECON 103',name:'Microeconomía',term:'Summer 2027',c:'#efb594',mods:[
-{t:'Valor, escasez y costo de oportunidad',g:'2 opc.',r:0,w:'18 a 24 ene',
+{id:'e',code:'ECON 103',name:'Microeconomía',term:'Fall 2027',c:'#efb594',mods:[
+{t:'Valor, escasez y costo de oportunidad',g:'2 opc.',r:0,
 s:'<p>Elegir algo es renunciar a otra cosa. El <b>costo de oportunidad</b> es el valor de la mejor alternativa que dejas, no la suma de todas. Lo ya gastado que no se recupera (<b>sunk cost</b>) no debe influir en lo que decides hoy.</p><p>Los economistas piensan en el <b>margen</b>: ¿vale la pena una unidad más?</p>',
 k:['Costo de oportunidad: la mejor alternativa perdida','Sunk cost: ignóralo','Haz más si beneficio marginal > costo marginal','Ventaja comparativa: menor costo de oportunidad'],
 x:'Pagaste $20 por el cine y la película es mala. Los $20 ya se fueron. La pregunta es si la próxima hora vale más ahí o afuera.',
@@ -316,7 +316,7 @@ q:[['The opportunity cost of a choice is',['the value of the best alternative gi
 ['In a day Ana makes 10 fish or 5 coconuts; Ben makes 6 fish or 6 coconuts. Who has the comparative advantage in fish?',['Ana','Ben','Both','Neither'],'A Ana un pez le cuesta 0.5 cocos; a Ben, 1.'],
 ['Diminishing marginal utility means each extra unit',['adds less satisfaction than the previous one','reduces total satisfaction','costs more','adds the same satisfaction'],'La utilidad total todavía puede subir.']],
 c:['¿Puede alguien ser mejor en todo y aun así ganar comerciando?','Sí. Tiene ventaja absoluta en todo, pero no comparativa en todo: gana especializándose en lo que hace relativamente mejor.']},
-{t:'Oferta, demanda y equilibrio',g:'S × D',r:0,w:'25 ene a 7 feb',
+{t:'Oferta, demanda y equilibrio',g:'S × D',r:0,
 s:'<p>El precio se ajusta hasta que la cantidad que se quiere comprar iguala la que se quiere vender. La trampa clásica: si cambia <b>el precio del mismo bien</b>, te mueves <i>sobre</i> la curva. Si cambia <b>otra cosa</b> (ingreso, gustos, insumos), la curva se <i>desplaza</i>.</p>',
 k:['Mueve la demanda: ingreso, gustos, sustitutos, expectativas, población','Mueve la oferta: insumos, tecnología, número de empresas','Si se mueven las dos, precio o cantidad queda ambiguo','Precio sobre el equilibrio: surplus; debajo: shortage'],
 x:'Qd = 120 − 3P, Qs = 2P + 20. Iguala: 100 = 5P, P = 20, Q = 60.',
@@ -326,7 +326,7 @@ q:[['Qd = 100 − 2P and Qs = 3P. Equilibrium price and quantity:',['P = 20, Q =
 ['Demand and supply both increase. Then',['quantity rises, price is ambiguous','price rises, quantity is ambiguous','both rise','both fall'],'Ambas suben Q; en P empujan en contra.'],
 ['A fall in the price of pizza, all else equal, causes',['a movement along the demand curve for pizza','a rightward shift of demand for pizza','a leftward shift of demand for pizza','a shift of supply'],'Es el precio del mismo bien.']],
 c:['Suben el precio y la cantidad de casas a la vez. ¿Contradice la ley de la demanda?','No. Es lo que pasa cuando la demanda se desplaza a la derecha: te mueves sobre la curva de oferta.']},
-{t:'Elasticidad',g:'%ΔQ',r:1,w:'8 a 14 feb',
+{t:'Elasticidad',g:'%ΔQ',r:1,
 s:'<p>La <b>elasticidad</b> mide cuánto reacciona la cantidad cuando cambia el precio, en porcentajes. Mayor a 1 es elástica (reacciona mucho); menor a 1, inelástica.</p><p>Sirve para dinero real: si tu demanda es inelástica, subir el precio sube tus ingresos. Piensa en el precio de un gamepass.</p>',
 k:['E = %ΔQ ÷ %ΔP, en valor absoluto','Inelástica: sube P, sube el ingreso','Más elástica si hay sustitutos, más tiempo o pesa en el presupuesto','En una recta, la elasticidad cambia de punto a punto'],
 x:'El precio sube de 4 a 6 y Q baja de 120 a 80. Midpoint: %ΔQ = −40/100, %ΔP = 2/5. E = 0.4 ÷ 0.4 = 1.',
@@ -336,7 +336,7 @@ q:[['Price rises 10% and quantity demanded falls 20%. Demand is',['elastic, 2','
 ['Which good has the most elastic demand?',['One brand of bottled water','Insulin','Water in general','Gasoline this week'],'Tiene sustitutos casi perfectos.'],
 ['A perfectly inelastic demand curve is',['vertical','horizontal','downward sloping','U-shaped'],'La cantidad no cambia nunca.']],
 c:['En P = 10 − Q, ¿a qué precio se maximiza el ingreso?','Ingreso = Q(10 − Q), máximo en Q = 5, P = 5. Ahí la elasticidad vale exactamente 1.']},
-{t:'Excedentes, impuestos y controles',g:'CS+PS',r:1,w:'15 a 28 feb',
+{t:'Excedentes, impuestos y controles',g:'CS+PS',r:1,
 s:'<p>El <b>consumer surplus</b> es lo que estabas dispuesto a pagar menos lo que pagaste. El <b>producer surplus</b> es lo que recibes menos tu costo. Juntos miden cuánto gana la sociedad.</p><p>Un impuesto reduce los intercambios. Lo que nadie se queda es la <b>deadweight loss</b>. Quién lo paga de verdad depende de la elasticidad, no de quién manda el cheque.</p>',
 k:['CS: triángulo bajo la demanda y sobre el precio','La parte más inelástica carga más impuesto','Precio máximo debajo del equilibrio: shortage','Precio mínimo sobre el equilibrio: surplus'],
 x:'Demanda P = 20 − Q y precio 8: Q = 12. CS = ½ · 12 · (20 − 8) = 72.',
@@ -346,7 +346,7 @@ q:[['Demand is P = 10 − Q and the price is 4. Consumer surplus is',['18','36',
 ['A rent ceiling below equilibrium causes',['a shortage','a surplus','no change','higher rents'],'Más gente busca y menos ofrecen.'],
 ['Deadweight loss is',['the value of trades that no longer happen','the tax revenue','the producer\'s cost','the price increase'],'No se lo queda ni el gobierno.']],
 c:['Qd = 100 − P, Qs = P, impuesto de 20 por unidad. ¿Recaudación y deadweight loss?','Sin impuesto Q = 50. Con impuesto: 100 − (Ps + 20) = Ps, Ps = 40, Q = 40. Recaudación 800; DWL = ½ · 20 · 10 = <b>100</b>.']},
-{t:'Producción y costos',g:'MC',r:2,w:'1 a 14 mar',
+{t:'Producción y costos',g:'MC',r:2,
 s:'<p>Con tamaño fijo, cada trabajador adicional termina aportando menos: <b>diminishing marginal returns</b>. Por eso el costo marginal acaba subiendo.</p><p>El <b>costo marginal (MC)</b> jala al promedio: si es menor lo baja, si es mayor lo sube. Por eso MC cruza a ATC justo en su mínimo, igual que tu próxima nota mueve tu GPA.</p>',
 k:['TC = FC + VC; ATC = TC ÷ Q','MC = ΔTC ÷ ΔQ','MC cruza AVC y ATC en sus mínimos','A largo plazo no hay costos fijos'],
 x:'FC = 60, VC de 5 unidades = 40, VC de 6 = 54. ATC(5) = 20; MC de la sexta = 14, así que ATC baja a 19.',
@@ -356,7 +356,7 @@ q:[['Fixed cost 100, total variable cost 50, output 10. ATC is',['15','10','5','
 ['Diminishing marginal returns occur because',['at least one input is fixed','workers get lazy','prices rise','the firm is a monopoly'],'Más gente comparte el mismo equipo.'],
 ['Economic profit differs from accounting profit because it subtracts',['opportunity costs','taxes only','fixed costs only','sunk costs'],'Incluye lo que tu tiempo y dinero ganarían en otra parte.']],
 c:['TC = 100 + 4Q + Q². ¿Qué Q minimiza ATC?','MC = 4 + 2Q y ATC = 100/Q + 4 + Q. Iguala: Q² = 100, <b>Q = 10</b>, ATC = 24.']},
-{t:'Competencia perfecta',g:'P=MC',r:2,w:'15 a 21 mar',
+{t:'Competencia perfecta',g:'P=MC',r:2,
 s:'<p>Muchas empresas pequeñas venden lo mismo, así que nadie controla el precio. Cada una produce hasta que <b>P = MC</b>.</p><p>A corto plazo sigue abierta aunque pierda, mientras cubra sus costos variables. A largo plazo, si hay ganancias entran rivales y las borran hasta que la ganancia económica es cero.</p>',
 k:['Precio dado: P = MR','Produce donde P = MC','Cierra a corto plazo si P < AVC','Largo plazo: P = mínimo de ATC, ganancia económica cero'],
 x:'MC = 2Q + 4, P = 20: Q = 8. Si ATC(8) = 15, la ganancia es (20 − 15) · 8 = 40.',
@@ -366,7 +366,7 @@ q:[['A competitive firm maximizes profit where',['P = MC','P = ATC','MR = ATC','
 ['Long-run economic profit in perfect competition is',['zero','positive','negative','equal to fixed cost'],'La entrada de rivales la elimina.'],
 ['For a competitive firm, marginal revenue equals',['the price','half the price','average cost','zero'],'Vender más no baja el precio.']],
 c:['Si la ganancia económica es cero, ¿por qué no cierran todas?','Porque ya cuenta el costo de oportunidad: los dueños ganan lo mismo que en su mejor alternativa.']},
-{t:'Monopolio y discriminación de precios',g:'MR=MC',r:2,w:'22 a 28 mar',
+{t:'Monopolio y discriminación de precios',g:'MR=MC',r:2,
 s:'<p>Un <b>monopolio</b> elige el precio, pero para vender más tiene que bajarlo para todos. Por eso su ingreso marginal es menor que el precio.</p><p>Produce donde <b>MR = MC</b> y cobra lo que dice la demanda en esa cantidad: menos producto y más caro que en competencia. Los descuentos de estudiante son <b>price discrimination</b>.</p>',
 k:['Demanda P = a − bQ tiene MR = a − 2bQ','Primero Q con MR = MC, luego P en la demanda','Genera deadweight loss','Para discriminar: separar grupos e impedir la reventa'],
 x:'P = 30 − Q, MC = 10: 30 − 2Q = 10, Q = 10, P = 20.',
@@ -376,7 +376,7 @@ q:[['Demand P = 20 − Q, MC = 4. The monopolist chooses',['Q = 8, P = 12','Q = 
 ['Perfect price discrimination leads to',['no deadweight loss','maximum consumer surplus','lower output','zero profit'],'Vende toda unidad que vale más que MC.'],
 ['Compared with competition, a monopoly produces',['less at a higher price','more at a lower price','the same at a higher price','less at a lower price'],'Restringe para subir el precio.']],
 c:['¿Por qué un monopolio nunca produce en la parte inelástica de la demanda?','Ahí MR es negativo. Con costos positivos, bajar la producción sube el ingreso y baja el costo: siempre conviene.']},
-{t:'Oligopolio y teoría de juegos',g:'Nash',r:3,w:'29 mar a 4 abr',
+{t:'Oligopolio y teoría de juegos',g:'Nash',r:3,
 s:'<p>Con pocas empresas, lo que te conviene depende de lo que hagan las otras. Un <b>equilibrio de Nash</b> es una situación en la que nadie mejora cambiando solo su decisión.</p><p>En el <b>dilema del prisionero</b>, cada uno hace lo mejor para sí y terminan peor que si cooperaran. Por eso los cárteles tienden a romperse. También es la base para pensar como trader.</p>',
 k:['Estrategia dominante: la mejor sin importar el rival','Nash: nadie quiere desviarse solo','Puede haber varios Nash, o ninguno puro','Si el juego se repite, la cooperación es posible'],
 x:'Para hallar Nash: marca la mejor respuesta de cada jugador ante cada jugada del otro. Las casillas con las dos marcas son Nash.',
@@ -386,7 +386,7 @@ q:[['A Nash equilibrium is a situation where',['no player gains by changing stra
 ['Cartels tend to break down because',['each member gains by secretly producing more','demand is always elastic','they lack fixed costs','prices are too low'],'Es un dilema del prisionero.'],
 ['Payoffs (row, column): (A,A) = 3,3; (A,B) = 0,5; (B,A) = 5,0; (B,B) = 1,1. The Nash equilibrium is',['(B, B)','(A, A)','(A, B)','(B, A)'],'B domina para ambos: 5 > 3 y 1 > 0.']],
 c:['Se eligen números de 0 a 100; gana quien esté más cerca de 2/3 del promedio. ¿Nash?','Nadie racional pasa de 67, luego de 44, y así hasta <b>0</b>. En la vida real suele ganar algo cercano a 20, porque la gente no razona tantos pasos.']},
-{t:'Externalidades y bienes públicos',g:'MSC',r:1,w:'5 a 11 abr',
+{t:'Externalidades y bienes públicos',g:'MSC',r:1,
 s:'<p>Una <b>externalidad</b> es un costo o beneficio para alguien que no participa en la compra. Si es negativa (contaminación), el mercado produce de más; si es positiva (vacunas), de menos.</p><p>Un <b>public good</b> no se agota y no se puede impedir su uso, así que casi todos esperan que otro pague: el free rider problem.</p>',
 k:['Impuesto pigouviano = daño marginal externo','Coase: con derechos claros y negociación barata, se arregla solo','Público: non-rival y non-excludable','Recurso común: rival pero non-excludable, se sobreexplota'],
 x:'MC privado = Q, daño de 10 por unidad, demanda P = 50 − Q. Mercado: Q = 25. Óptimo: 50 − Q = Q + 10, Q = 20.',
@@ -396,7 +396,7 @@ q:[['With a negative externality, an unregulated market produces',['too much','t
 ['A public good is',['non-rival and non-excludable','rival and excludable','anything the government provides','non-rival and excludable'],'Por ejemplo, la defensa nacional.'],
 ['Fish in the open ocean are an example of',['a common resource','a public good','a private good','a club good'],'Lo que pesca uno ya no lo pesca otro.']],
 c:['¿Por qué cap and trade reduce contaminación al menor costo?','Quien puede reducir barato vende sus permisos a quien le sale caro. Al final todos igualan su costo marginal de reducir.']},
-{t:'Trabajo y factores',g:'MRP=w',r:1,w:'12 a 25 abr',
+{t:'Trabajo y factores',g:'MRP=w',r:1,
 s:'<p>Las empresas contratan mientras lo que aporta un trabajador más (<b>marginal revenue product</b>) sea al menos su salario. La demanda de trabajo depende de cuánto vale lo que produces.</p><p>Es la explicación económica de tu plan: habilidades escasas en industrias donde cada hora genera mucho.</p>',
 k:['MRP = MP × MR (o × P en competencia)','Contrata hasta MRP = w','Sube la demanda de trabajo: más productividad o precio más alto','Monopsonio: un solo comprador de trabajo paga menos'],
 x:'Un trabajador más produce 6 sillas a $15: MRP = $90 al día. Si el salario es $80, conviene contratarlo.',
@@ -650,7 +650,7 @@ R`Evalúa <code>3 4 + 2 *</code> (notación postfija): push 3, push 4, + da 7, p
 [`A web browser's Back button is naturally a`,['stack','queue','heap','hash table'],`Lo último visitado sale primero.`],
 [`Two stacks can implement a queue with amortized`,['O(1) per operation','O(n) per operation','O(log n) per operation','it is impossible'],`Cada elemento se mueve una sola vez.`]],
 [`Diseña una pila que también devuelva el mínimo en O(1).`,`Guarda en cada nodo el par (valor, mínimo hasta aquí). Al hacer push: mín = min(valor, mínimo del tope).`])]},
-{id:'a',code:'ECON 105',name:'Macroeconomía',term:'Fall 2027',l:[['MRU: Macroeconomics, playlist','https://www.youtube.com/playlist?list=PL-uRhZ_p-BM52EbMG1NR1ZfG9tEvcxE4u']],mods:[
+{id:'a',code:'ECON 105',name:'Macroeconomía',term:'Summer 2027',l:[['MRU: Macroeconomics, playlist','https://www.youtube.com/playlist?list=PL-uRhZ_p-BM52EbMG1NR1ZfG9tEvcxE4u']],mods:[
 M('PIB','C+I+G+NX',0,R`<p>El <b>GDP</b> es el valor de mercado de los bienes y servicios <b>finales</b> producidos en un país en un periodo. Finales, para no contar el trigo dos veces.</p><p>El nominal usa precios de hoy; el real, precios fijos. Solo el real dice si se produjo más.</p>`,
 [R`\(Y=C+I+G+NX\)`,R`Deflactor: \(\frac{\text{nominal}}{\text{real}}\times100\)`,'No cuenta: usados, acciones, transferencias','Comprar acciones no es "investment" en macro'],
 R`2026: 10 panes a $2. 2027: 12 panes a $3. PIB real 2027 con precios de 2026: 24. Crecimiento real: 20%, aunque el nominal subió 80%.`,
@@ -996,9 +996,9 @@ const GYM=[
 ['g_sharpe',1,'Sharpe y caída máxima','<code>caida(p)</code>: mayor caída desde un máximo, como fracción positiva.','def caida(p):\n    ','assert abs(caida([100,120,90,130])-0.25)<1e-9\nassert caida([1,2,3])==0\nassert abs(caida([100,50,75,25])-0.75)<1e-9','Lleva el máximo visto hasta ahora.']];
 // Ruta: [etapa, meta, tareas]
 const ROUTE=[
-['Ahora a mayo de 2027','Entrar con el primer término ya visto.',['Hacer el diagnóstico sin ayuda','Aprobar los 4 módulos de Bases','Aprobar los 29 módulos del primer término','Sacar 85% o más en los tres finales','Resolver los 7 problemas fáciles del gimnasio de código','10 minutos diarios de cálculo mental','Publicar un proyecto en GitHub con README y captura','Medir jugadores, retención e ingresos de tus juegos de Roblox']],
+['Ahora a mayo de 2027','Entrar con el primer término ya visto.',['Hacer el diagnóstico sin ayuda','Aprobar los 4 módulos de Bases','Aprobar los 26 módulos del primer término y los 2 primeros de Micro','Sacar 85% o más en los tres finales','Resolver los 7 problemas fáciles del gimnasio de código','10 minutos diarios de cálculo mental','Publicar un proyecto en GitHub con README y captura','Medir jugadores, retención e ingresos de tus juegos de Roblox']],
 ['Summer 2027','A en todo. Las notas del primer término pesan mucho en cualquier transferencia.',['Leer el syllabus de cada curso el primer día y anotar fechas y pesos','Ver el tema aquí antes de cada clase','Ir a office hours cada semana, aunque entiendas','Hacer exámenes viejos con reloj desde dos semanas antes','Conocer a 3 personas fuertes por curso y estudiar juntos','Hablar con un advisor sobre los requisitos exactos para declarar o transferirte']],
-['Fall 2027','Mostrar que puedes con matemática y código a la vez.',['MATH 152, CMPT 125 y MACM 101 con A','50 problemas de código resueltos y entendidos','Entrar a un club de datos, trading o programación','Participar en una competencia: ICPC, Kaggle o un hackathon','Primera versión del CV en una página, revisada por dos personas']],
+['Fall 2027','Mostrar que puedes con matemática y código a la vez.',['MATH 152, CMPT 125, MACM 101 y ECON 103: elige la carga que puedas llevar con A','50 problemas de código resueltos y entendidos','Entrar a un club de datos, trading o programación','Participar en una competencia: ICPC, Kaggle o un hackathon','Primera versión del CV en una página, revisada por dos personas']],
 ['Spring 2028','Convertir notas en opciones.',['STAT 270 y CMPT 225 con A','Proyecto de datos: pregunta, datos reales, conclusión clara','Averiguar cuándo abren las solicitudes de co-op y pasantías: muchas de quant cierran casi un año antes','Aplicar a programas de primer y segundo año de firmas de trading','30 solicitudes de pasantía, registradas en una hoja']],
 ['Segundo y tercer año','La pasantía que cambia el sueldo.',['Econometría, álgebra lineal, probabilidad avanzada y machine learning','150 problemas de código en total','40 o más en el simulador de cálculo mental, y subiendo','10 entrevistas de práctica en voz alta','Un proyecto cuantitativo con backtest honesto: costos incluidos y datos fuera de muestra','Volver a aplicar aunque te hayan rechazado']]];
 
@@ -16049,7 +16049,7 @@ return REG;
 
 // Se ejecuta después de todo el contenido y antes de la app.
 const GROUPS=['Antes de entrar','Summer 2027','Fall 2027','Spring 2028','Más adelante','Cracked'];
-COURSES.forEach(c=>c.mods.forEach(m=>{if(!m.w)m.w=c.term==='Antes de entrar'?'Primeras dos semanas':c.term==='Cracked'?'Todo el año':c.term}));
+COURSES.forEach(c=>c.mods.forEach(m=>{if(!m.w)m.w=c.term==='Antes de entrar'?'Primeras dos semanas':c.term==='Cracked'?'Todo el año':c.id==='a'?'Antes de mayo':c.term}));
 COURSES.sort((a,b)=>GROUPS.indexOf(a.term)-GROUPS.indexOf(b.term));
 
 // Generado por tools/enlaces.js
@@ -16169,6 +16169,7 @@ function norm(d){const o=DEF(),b=DEF();if(isO(d))for(const k in d)o[k]=d[k];
  if(!GROUPS.includes(o.tab))o.tab=GROUPS[1];if(!isO(o.diag)||!isO(o.diag.per))o.diag=null;if(!isO(o.run)||!Array.isArray(o.run.qs)||!o.run.qs.length)o.run=null;
  o.err=o.err.filter(e=>isO(e)&&typeof e.q==='string'&&Array.isArray(e.o)&&mod(e.m));o.days=o.days.filter(okDate);o.exams=o.exams.filter(x=>isO(x)&&typeof x.p==='number');
  const p=o.plan;if(!okDate(p.s))p.s=day();if(!okDate(p.t))p.t='2027-05-10';p.h=Math.min(60,Math.max(2,Math.round(+p.h)||11));p.off=[-1,0,1,2,3,4,5,6].includes(p.off)?p.off:0;
+ if(p.v!==2){p.v=2;p.f=null} // cambió el orden de los cursos: la fecha de referencia vuelve a empezar
  if(![0,1,2].includes(o.fs))o.fs=0;if(typeof o.gt!=='string')o.gt='';
  const old=TD()-150;for(const k in o.act)if(!okDate(k)||dnum(k)<old)delete o.act[k];
  return o}
@@ -16250,14 +16251,17 @@ function spec(id){const ids=c=>modsOf(c).map(m=>m.id);
 const tried=id=>S.exams.some(x=>x.id===id);
 // ---------- plan de estudio ----------
 // Etapas en orden. Dentro de cada etapa, cada curso es una pista; las Bases van delante de MATH 151.
+// Macro va antes que Micro, pero se apoya en sus dos primeros módulos: el plan los pone delante y no los repite en Fall.
+const PREV=['e0','e1'],stMods=c=>modsOf(c).filter(m=>!PREV.includes(m.id)),trMods=t=>[...(t.x||[]),...t.cs.flatMap(stMods)];
 const STG=(()=>{const out=[];GROUPS.slice(1).forEach(g=>{const cs=COURSES.filter(c=>c.term===g);if(cs.length)out.push(cs.map(c=>({c,cs:[c]})))});
- const pre=PRE();if(pre.length){if(!out.length)out.push([]);const t=out[0].find(t=>t.c.id==='m');if(t)t.cs=[...pre,t.c];else out[0].unshift(...pre.map(c=>({c,cs:[c]})))}return out})();
+ const pre=PRE();if(pre.length){if(!out.length)out.push([]);const t=out[0].find(t=>t.c.id==='m');if(t)t.cs=[...pre,t.c];else out[0].unshift(...pre.map(c=>({c,cs:[c]})))}
+ const mac=out[0]&&out[0].find(t=>t.c.id==='a');if(mac)mac.x=PREV.map(mod).filter(Boolean);return out})();
 const r5=x=>Math.round(x/5)*5;
 // Simula el plan día por día desde hoy (o desde mañana, si virt trae lo que ya está agendado para hoy).
 // Es determinista: con el mismo progreso y los mismos ajustes sale siempre igual.
 function sim(virt,h){const cfg=S.plan,H=h||cfg.h,t0=Math.max(TD()+(virt?1:0),dnum(cfg.s)),C=Math.max(20,r5(H*60/(cfg.off<0?7:6))),R0=Math.min(20,r5(C*.25)),W=C-R0,maxB=W>=150?3:2;
  const mask=id=>mp(id)[1]|(virt&&virt.mask[id]||0),did=id=>tried(id)||!!(virt&&virt.ex[id]);
- const build=si=>{const ts=STG[si].map((t,i)=>{const units=[];t.cs.forEach(c=>{const ms=modsOf(c),hf=Math.ceil(ms.length/2);ms.forEach((m,j)=>{const st=left(m,mask(m.id));if(st.length)units.push({k:'m',m,st});
+ const build=si=>{const ts=STG[si].map((t,i)=>{const units=[];(t.x||[]).forEach(m=>{const st=left(m,mask(m.id));if(st.length)units.push({k:'m',m,st})});t.cs.forEach(c=>{const ms=stMods(c),hf=Math.ceil(ms.length/2);ms.forEach((m,j)=>{const st=left(m,mask(m.id));if(st.length)units.push({k:'m',m,st});
     if(j===hf-1&&ms.length>1&&!did(c.id+'mid')&&ms.slice(hf).some(x=>!passed(x.id)))units.push({k:'x',id:c.id+'mid',c});if(j===ms.length-1&&!did(c.id+'fin'))units.push({k:'x',id:c.id+'fin',c})})});
    units.forEach(u=>{if(u.k==='x'){const s=spec(u.id);u.t=s.t;u.min=s.min}});return{i,c:t.c,units,cr:0,rem:units.reduce((s,u)=>s+(u.k==='x'?u.min:u.st.reduce((a,x)=>a+x.min,0)),0)}});
   const tot=ts.reduce((s,t)=>s+t.rem,0)||1;ts.forEach(t=>t.sh=t.rem/tot);return ts};
@@ -16545,8 +16549,8 @@ function drill(l){const long=l===80,secs=long?480:120,name=long?'80 en 8':'Nivel
  $('sk').onclick=()=>{skip++;n++;nx()};$('dend').onclick=fin;nx();
  tick=setInterval(()=>{const s=Math.max(0,Math.round((end-Date.now())/1000));say('clk',Math.floor(s/60)+':'+pad(s%60));if(!s)fin()},250)}
 // ---------- vistas ----------
-const nextMods=()=>{for(const st of STG){const n=st.flatMap(t=>t.cs).map(c=>modsOf(c).find(m=>!passed(m.id))).filter(Boolean);if(n.length)return n}return[]};
-const workOf=si=>STG[si]?STG[si].flatMap(t=>t.cs).reduce((s,c)=>s+modsOf(c).reduce((a,m)=>a+left(m,mp(m.id)[1]).reduce((x,y)=>x+y.min,0),0)+['mid','fin'].reduce((a,k)=>a+(tried(c.id+k)||(k==='mid'&&modsOf(c).length<2)?0:spec(c.id+k).min),0),0):0;
+const nextMods=()=>{for(const st of STG){const n=st.flatMap(t=>[...(t.x&&t.x.some(m=>!passed(m.id))?[t.x]:t.cs.map(stMods))]).map(ms=>ms.find(m=>!passed(m.id))).filter(Boolean);if(n.length)return n}return[]};
+const workOf=si=>STG[si]?STG[si].flatMap(trMods).reduce((a,m)=>a+left(m,mp(m.id)[1]).reduce((x,y)=>x+y.min,0),0)+STG[si].flatMap(t=>t.cs).reduce((s,c)=>s+['mid','fin'].reduce((a,k)=>a+(tried(c.id+k)||(k==='mid'&&modsOf(c).length<2)?0:spec(c.id+k).min),0),0):0;
 const termOf=id=>{const s=spec(id);return s&&s.c?s.c.term:GROUPS[1]};
 const hrs=m=>m<90?m+' min':(Math.round(m/6)/10).toLocaleString('es')+' h';
 // Tareas de hoy: repaso (si hay), lo que toca del plan, código y cálculo mental.
@@ -16601,7 +16605,7 @@ ciclo(){const I=S.ib,rows=ibRows(I.r),opt=(v,t,s)=>`<option value="${v}"${v==s?'
  return`<a class="back" href="#cursos">Cursos</a><h1>Tu primer ciclo</h1><p class="lead">Summer 2027 en SFU, del 10 de mayo al 9 de agosto. Horarios leídos en sfu.ca el 28 de diciembre de 2026; pueden cambiar antes de que te matricules.</p>
  <section class="card ciclo"><h2>Horario publicado</h2><ul class="log">${sch.map(x=>`<li><span><b>${x[0]}</b><small>${x[2]}${x[3]?'. '+x[3]:''}</small></span><b>${x[1]} créditos</b></li>`).join('')}</ul></section>
  <div class="note warn"><b>CMPT 120 y ECON 103 chocan los miércoles de 10:30 a 11:20.</b> Cada uno tiene una sola clase publicada, así que hoy no se pueden llevar juntos.</div>
- <section class="card"><h2>Lo que recomiendo</h2><p><b>MATH 150, CMPT 120 y ECON 105.</b> Son 11 créditos y las clases no se cruzan. ECON 103 pasa a Fall: ECON 201 pide los dos, y el orden entre ellos no importa para llegar.</p><p>Si abren otra sección de ECON 103, puedes volver al plan original. Micro sigue primero en esta app porque es la base más fácil de empezar; con esta combinación, estudia también Macro antes de mayo.</p></section>
+ <section class="card"><h2>Lo que recomiendo</h2><p><b>MATH 150, CMPT 120 y ECON 105.</b> Son 11 créditos y las clases no se cruzan. ECON 103 pasa a Fall: ECON 201 pide los dos, y el orden entre ellos no importa para llegar.</p><p>Tu plan de estudio ya sigue este orden. Antes de Macro pone los dos primeros módulos de Micro (costo de oportunidad, oferta y demanda), porque Macro se apoya en ellos. Si abren otra sección de ECON 103, puedes cambiar de idea sin perder nada.</p></section>
  <section class="card"><h2>MATH 150, no MATH 151</h2><p>MATH 151 no aparece en verano. MATH 150 cubre los mismos temas con más repaso de funciones, y las dos sirven para entrar a MATH 152. Solo puedes contar una.</p><ul><li>La primera semana hay un <b>test diagnóstico</b>.</li><li>En Summer 2026: final 40%, parciales 15% y 20%, quizzes 10%, tareas en línea 10%, seminario 5%.</li><li>Pide Pre-Calculus 12 o equivalente con B+ o más.</li></ul><p><a href="https://www.sfu.ca/students/calendar/2027/spring/courses/math/150.html" target="_blank" rel="noopener">Descripción oficial</a>, <a href="https://www.sfu.ca/outlines.html?2026/summer/math/150/d100" target="_blank" rel="noopener">temario de Summer 2026</a>, <a href="https://www.sfu.ca/outlines.html?2027/summer/math/150/d100" target="_blank" rel="noopener">sección de Summer 2027</a></p></section>
  <h2>Tus créditos del IB</h2><section class="card ciclo"><p>Escribe tus materias y notas. Se guardan solo en este navegador.</p><label style="display:flex;gap:10px;align-items:center;min-height:44px"><input type="checkbox" id="ibd"${I.d!==false?' checked':''}>Tengo el diploma completo</label>
  <div id="ibf">${rows.map((r,i)=>`<fieldset class="ibr"><legend class="sr">Materia ${i+1}</legend><div class="field"><label for="ibk${i}">Materia ${i+1}</label><select id="ibk${i}" data-ib="${i},0">${Object.keys(IBT).map(k=>opt(k,IBT[k][0],r[0])).join('')}</select></div><div class="field"><label for="ibl${i}">Nivel</label><select id="ibl${i}" data-ib="${i},1"${IBT[r[0]][4]?' disabled':''}>${opt('HL','HL',r[1])}${opt('SL','SL',r[1])}</select></div><div class="field"><label for="ibg${i}">Nota</label><select id="ibg${i}" data-ib="${i},2">${[7,6,5,4,3,2,1].map(g=>opt(g,g,r[2])).join('')}</select></div><button class="btn" data-ibx="${i}" aria-label="Quitar ${IBT[r[0]][0]}">Quitar</button></fieldset>`).join('')}</div>${rows.length<10?'<button class="btn" id="iba">Agregar materia</button>':''}<div id="ibo" aria-live="polite"></div></section>

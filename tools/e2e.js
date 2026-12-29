@@ -167,6 +167,10 @@ async 'sin almacenamiento y dentro de un iframe aislado, la app funciona'(){
  await go('inicio');ok(await page.$('.hero'),'carga sin localStorage');await go('m1');await page.click('#sn');await go('datos');ok(/no está guardando/.test(await page.textContent('#view')),'avisa que no guarda');eq(errs,[],'errores sin almacenamiento');await ctx.close();
  const b=await open();await b.page.setContent(`<iframe sandbox="allow-scripts" src="${URL}#m1" style="width:1000px;height:800px"></iframe>`);const f=b.page.frames()[1];await f.waitForSelector('#panel > *');
  await f.click('#t-vid');ok(!(await f.$('#panel iframe')),'no incrusta videos dentro de un marco');ok(await f.$('#panel .vcard'),'muestra enlaces a los videos');eq(b.errs,[],'errores en el iframe');await b.ctx.close()},
+async 'orden: Macro en el primer término, con dos módulos de Micro delante'(){
+ const{ctx,page,errs,go}=await open({at:'2026-12-29T15:00:00Z'});await go('cursos');const c=await page.textContent('#view');ok(/ECON 105/.test(c)&&!/ECON 103 /.test(c.replace(/chocan[^.]*/,'')),'Summer 2027 muestra Macro');
+ await go('plan');const seen=[];for(let i=0;i<60;i++){seen.push(...await page.$$eval('.wk a[href]',a=>a.map(x=>x.getAttribute('href'))));if(await page.isDisabled('#pwn'))break;await page.click('#pwn')}
+ const at=h=>seen.indexOf(h);ok(at('#e0')>=0&&at('#e1')>at('#e0')&&at('#a0')>at('#e1'),'orden e0, e1, a0: '+[at('#e0'),at('#e1'),at('#a0')]);ok(at('#e2')>seen.lastIndexOf('#a6'),'el resto de Micro va después de Macro');ok(seen.lastIndexOf('#e1')<at('#a0'),'no se repiten');eq(errs,[],'errores');await ctx.close()},
 async 'primer ciclo: créditos del IB, enlace para cargar notas y MATH 150'(){
  const{ctx,page,errs,go,S}=await open();await go('cursos');ok(/MATH 150/.test(await page.textContent('#view'))&&!/MATH 151/.test(await page.textContent('#view')),'el curso es MATH 150');await page.click('a.note[href="#ciclo"]');await page.waitForSelector('#iba');
  await page.click('#iba');await page.selectOption('#ibk0','ec');await page.selectOption('#ibg0','6');ok(/No te matricules en ECON 103, ECON 105/.test(await page.textContent('#ibo')),'avisa lo que no hay que repetir');

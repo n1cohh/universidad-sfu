@@ -95,6 +95,7 @@ function norm(d){const o=DEF(),b=DEF();if(isO(d))for(const k in d)o[k]=d[k];
  if(!GROUPS.includes(o.tab))o.tab=GROUPS[1];if(!isO(o.diag)||!isO(o.diag.per))o.diag=null;if(!isO(o.run)||!Array.isArray(o.run.qs)||!o.run.qs.length)o.run=null;
  o.err=o.err.filter(e=>isO(e)&&typeof e.q==='string'&&Array.isArray(e.o)&&mod(e.m));o.days=o.days.filter(okDate);o.exams=o.exams.filter(x=>isO(x)&&typeof x.p==='number');
  const p=o.plan;if(!okDate(p.s))p.s=day();if(!okDate(p.t))p.t='2027-05-10';p.h=Math.min(60,Math.max(2,Math.round(+p.h)||11));p.off=[-1,0,1,2,3,4,5,6].includes(p.off)?p.off:0;
+ if(p.v!==2){p.v=2;p.f=null} // cambió el orden de los cursos: la fecha de referencia vuelve a empezar
  if(![0,1,2].includes(o.fs))o.fs=0;if(typeof o.gt!=='string')o.gt='';
  const old=TD()-150;for(const k in o.act)if(!okDate(k)||dnum(k)<old)delete o.act[k];
  return o}
@@ -176,14 +177,17 @@ function spec(id){const ids=c=>modsOf(c).map(m=>m.id);
 const tried=id=>S.exams.some(x=>x.id===id);
 // ---------- plan de estudio ----------
 // Etapas en orden. Dentro de cada etapa, cada curso es una pista; las Bases van delante de MATH 151.
+// Macro va antes que Micro, pero se apoya en sus dos primeros módulos: el plan los pone delante y no los repite en Fall.
+const PREV=['e0','e1'],stMods=c=>modsOf(c).filter(m=>!PREV.includes(m.id)),trMods=t=>[...(t.x||[]),...t.cs.flatMap(stMods)];
 const STG=(()=>{const out=[];GROUPS.slice(1).forEach(g=>{const cs=COURSES.filter(c=>c.term===g);if(cs.length)out.push(cs.map(c=>({c,cs:[c]})))});
- const pre=PRE();if(pre.length){if(!out.length)out.push([]);const t=out[0].find(t=>t.c.id==='m');if(t)t.cs=[...pre,t.c];else out[0].unshift(...pre.map(c=>({c,cs:[c]})))}return out})();
+ const pre=PRE();if(pre.length){if(!out.length)out.push([]);const t=out[0].find(t=>t.c.id==='m');if(t)t.cs=[...pre,t.c];else out[0].unshift(...pre.map(c=>({c,cs:[c]})))}
+ const mac=out[0]&&out[0].find(t=>t.c.id==='a');if(mac)mac.x=PREV.map(mod).filter(Boolean);return out})();
 const r5=x=>Math.round(x/5)*5;
 // Simula el plan día por día desde hoy (o desde mañana, si virt trae lo que ya está agendado para hoy).
 // Es determinista: con el mismo progreso y los mismos ajustes sale siempre igual.
 function sim(virt,h){const cfg=S.plan,H=h||cfg.h,t0=Math.max(TD()+(virt?1:0),dnum(cfg.s)),C=Math.max(20,r5(H*60/(cfg.off<0?7:6))),R0=Math.min(20,r5(C*.25)),W=C-R0,maxB=W>=150?3:2;
  const mask=id=>mp(id)[1]|(virt&&virt.mask[id]||0),did=id=>tried(id)||!!(virt&&virt.ex[id]);
- const build=si=>{const ts=STG[si].map((t,i)=>{const units=[];t.cs.forEach(c=>{const ms=modsOf(c),hf=Math.ceil(ms.length/2);ms.forEach((m,j)=>{const st=left(m,mask(m.id));if(st.length)units.push({k:'m',m,st});
+ const build=si=>{const ts=STG[si].map((t,i)=>{const units=[];(t.x||[]).forEach(m=>{const st=left(m,mask(m.id));if(st.length)units.push({k:'m',m,st})});t.cs.forEach(c=>{const ms=stMods(c),hf=Math.ceil(ms.length/2);ms.forEach((m,j)=>{const st=left(m,mask(m.id));if(st.length)units.push({k:'m',m,st});
     if(j===hf-1&&ms.length>1&&!did(c.id+'mid')&&ms.slice(hf).some(x=>!passed(x.id)))units.push({k:'x',id:c.id+'mid',c});if(j===ms.length-1&&!did(c.id+'fin'))units.push({k:'x',id:c.id+'fin',c})})});
    units.forEach(u=>{if(u.k==='x'){const s=spec(u.id);u.t=s.t;u.min=s.min}});return{i,c:t.c,units,cr:0,rem:units.reduce((s,u)=>s+(u.k==='x'?u.min:u.st.reduce((a,x)=>a+x.min,0)),0)}});
   const tot=ts.reduce((s,t)=>s+t.rem,0)||1;ts.forEach(t=>t.sh=t.rem/tot);return ts};
@@ -471,8 +475,8 @@ function drill(l){const long=l===80,secs=long?480:120,name=long?'80 en 8':'Nivel
  $('sk').onclick=()=>{skip++;n++;nx()};$('dend').onclick=fin;nx();
  tick=setInterval(()=>{const s=Math.max(0,Math.round((end-Date.now())/1000));say('clk',Math.floor(s/60)+':'+pad(s%60));if(!s)fin()},250)}
 // ---------- vistas ----------
-const nextMods=()=>{for(const st of STG){const n=st.flatMap(t=>t.cs).map(c=>modsOf(c).find(m=>!passed(m.id))).filter(Boolean);if(n.length)return n}return[]};
-const workOf=si=>STG[si]?STG[si].flatMap(t=>t.cs).reduce((s,c)=>s+modsOf(c).reduce((a,m)=>a+left(m,mp(m.id)[1]).reduce((x,y)=>x+y.min,0),0)+['mid','fin'].reduce((a,k)=>a+(tried(c.id+k)||(k==='mid'&&modsOf(c).length<2)?0:spec(c.id+k).min),0),0):0;
+const nextMods=()=>{for(const st of STG){const n=st.flatMap(t=>[...(t.x&&t.x.some(m=>!passed(m.id))?[t.x]:t.cs.map(stMods))]).map(ms=>ms.find(m=>!passed(m.id))).filter(Boolean);if(n.length)return n}return[]};
+const workOf=si=>STG[si]?STG[si].flatMap(trMods).reduce((a,m)=>a+left(m,mp(m.id)[1]).reduce((x,y)=>x+y.min,0),0)+STG[si].flatMap(t=>t.cs).reduce((s,c)=>s+['mid','fin'].reduce((a,k)=>a+(tried(c.id+k)||(k==='mid'&&modsOf(c).length<2)?0:spec(c.id+k).min),0),0):0;
 const termOf=id=>{const s=spec(id);return s&&s.c?s.c.term:GROUPS[1]};
 const hrs=m=>m<90?m+' min':(Math.round(m/6)/10).toLocaleString('es')+' h';
 // Tareas de hoy: repaso (si hay), lo que toca del plan, código y cálculo mental.
@@ -527,7 +531,7 @@ ciclo(){const I=S.ib,rows=ibRows(I.r),opt=(v,t,s)=>`<option value="${v}"${v==s?'
  return`<a class="back" href="#cursos">Cursos</a><h1>Tu primer ciclo</h1><p class="lead">Summer 2027 en SFU, del 10 de mayo al 9 de agosto. Horarios leídos en sfu.ca el 28 de diciembre de 2026; pueden cambiar antes de que te matricules.</p>
  <section class="card ciclo"><h2>Horario publicado</h2><ul class="log">${sch.map(x=>`<li><span><b>${x[0]}</b><small>${x[2]}${x[3]?'. '+x[3]:''}</small></span><b>${x[1]} créditos</b></li>`).join('')}</ul></section>
  <div class="note warn"><b>CMPT 120 y ECON 103 chocan los miércoles de 10:30 a 11:20.</b> Cada uno tiene una sola clase publicada, así que hoy no se pueden llevar juntos.</div>
- <section class="card"><h2>Lo que recomiendo</h2><p><b>MATH 150, CMPT 120 y ECON 105.</b> Son 11 créditos y las clases no se cruzan. ECON 103 pasa a Fall: ECON 201 pide los dos, y el orden entre ellos no importa para llegar.</p><p>Si abren otra sección de ECON 103, puedes volver al plan original. Micro sigue primero en esta app porque es la base más fácil de empezar; con esta combinación, estudia también Macro antes de mayo.</p></section>
+ <section class="card"><h2>Lo que recomiendo</h2><p><b>MATH 150, CMPT 120 y ECON 105.</b> Son 11 créditos y las clases no se cruzan. ECON 103 pasa a Fall: ECON 201 pide los dos, y el orden entre ellos no importa para llegar.</p><p>Tu plan de estudio ya sigue este orden. Antes de Macro pone los dos primeros módulos de Micro (costo de oportunidad, oferta y demanda), porque Macro se apoya en ellos. Si abren otra sección de ECON 103, puedes cambiar de idea sin perder nada.</p></section>
  <section class="card"><h2>MATH 150, no MATH 151</h2><p>MATH 151 no aparece en verano. MATH 150 cubre los mismos temas con más repaso de funciones, y las dos sirven para entrar a MATH 152. Solo puedes contar una.</p><ul><li>La primera semana hay un <b>test diagnóstico</b>.</li><li>En Summer 2026: final 40%, parciales 15% y 20%, quizzes 10%, tareas en línea 10%, seminario 5%.</li><li>Pide Pre-Calculus 12 o equivalente con B+ o más.</li></ul><p><a href="https://www.sfu.ca/students/calendar/2027/spring/courses/math/150.html" target="_blank" rel="noopener">Descripción oficial</a>, <a href="https://www.sfu.ca/outlines.html?2026/summer/math/150/d100" target="_blank" rel="noopener">temario de Summer 2026</a>, <a href="https://www.sfu.ca/outlines.html?2027/summer/math/150/d100" target="_blank" rel="noopener">sección de Summer 2027</a></p></section>
  <h2>Tus créditos del IB</h2><section class="card ciclo"><p>Escribe tus materias y notas. Se guardan solo en este navegador.</p><label style="display:flex;gap:10px;align-items:center;min-height:44px"><input type="checkbox" id="ibd"${I.d!==false?' checked':''}>Tengo el diploma completo</label>
  <div id="ibf">${rows.map((r,i)=>`<fieldset class="ibr"><legend class="sr">Materia ${i+1}</legend><div class="field"><label for="ibk${i}">Materia ${i+1}</label><select id="ibk${i}" data-ib="${i},0">${Object.keys(IBT).map(k=>opt(k,IBT[k][0],r[0])).join('')}</select></div><div class="field"><label for="ibl${i}">Nivel</label><select id="ibl${i}" data-ib="${i},1"${IBT[r[0]][4]?' disabled':''}>${opt('HL','HL',r[1])}${opt('SL','SL',r[1])}</select></div><div class="field"><label for="ibg${i}">Nota</label><select id="ibg${i}" data-ib="${i},2">${[7,6,5,4,3,2,1].map(g=>opt(g,g,r[2])).join('')}</select></div><button class="btn" data-ibx="${i}" aria-label="Quitar ${IBT[r[0]][0]}">Quitar</button></fieldset>`).join('')}</div>${rows.length<10?'<button class="btn" id="iba">Agregar materia</button>':''}<div id="ibo" aria-live="polite"></div></section>
