@@ -4,7 +4,8 @@ App de estudio en una sola página: 14 cursos y 108 módulos, desde precálculo 
 
 - Lecciones, ejemplos resueltos, 40 laboratorios interactivos, videos incrustados y lecturas
 - 1702 preguntas escritas, exámenes con reloj y problemas de desarrollo
-- Plan día por día, tarjetas con repaso espaciado y cuaderno de errores
+- Programa de 18 semanas (4 de enero a 9 de mayo de 2027): 117 problemas con solución y puntaje, hojas para el tutor, 18 proyectos, textos en inglés, finales escritos y nota calculada
+- Plan día por día que sigue ese programa, tarjetas con repaso espaciado y cuaderno de errores
 - 71 problemas de Python y 30 de SQL que se corrigen en el navegador (Pyodide)
 - Página "Tu primer ciclo": horario publicado y calculadora de créditos del IB
 - 12 proyectos de portafolio y 10 entrevistas de práctica
@@ -27,7 +28,7 @@ Abre `http://localhost:8000`. Con doble clic en el archivo, YouTube no deja incr
 
 ## Cambiar el contenido
 
-Los cursos están en `src/data.js` y `src/data2.js`; las lecciones a fondo, en `src/plus/`. Después de editar:
+Los cursos están en `src/data.js` y `src/data2.js`; las lecciones a fondo, en `src/plus/`; el programa de enero a mayo, en `src/programa/` (`a.js`, `b.js` y `c.js` son las semanas). Después de editar:
 
 ```bash
 python3 build.py

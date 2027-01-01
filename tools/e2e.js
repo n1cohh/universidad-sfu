@@ -35,10 +35,10 @@ const OLD={xp:340,best:{m0:100,m1:75,c0:88},err:[{q:'Simplify \\(e^{2\\ln 3}\\).
 const T={
 async 'carga limpia: todas las vistas, sin errores ni desborde, a 1200 y 380 px'(){
  for(const w of[1200,380]){const{ctx,page,errs,go}=await open({w});
-  const routes=['inicio','cursos','plan','repaso','tarjetas','errores','practica','formulas','ruta','examenes','diagnostico','datos','buscar','calculo','gimnasio','sql','proyectos','entrevistas','m0','m1','c0','b0','q0','g_suma','ruta-que-no-existe'];
+  const routes=['inicio','programa','semana-1','semana-6.guia','semana-10.tutor','semana-18.cierre','cursos','plan','repaso','tarjetas','errores','practica','formulas','ruta','examenes','diagnostico','datos','buscar','calculo','gimnasio','sql','proyectos','entrevistas','m0','m1','c0','b0','q0','g_suma','ruta-que-no-existe'];
   for(const r of routes){await go(r);ok(await page.$('#view h1'),`${r} a ${w}px no tiene h1`);
    const over=await page.evaluate(()=>document.documentElement.scrollWidth-document.documentElement.clientWidth);ok(over<=1,`${r} a ${w}px se desborda ${over}px a lo ancho`);
-   const bad=await page.evaluate(()=>[...document.querySelectorAll('#view a[href^="#"]')].map(a=>a.getAttribute('href')).filter(h=>!/^#[\w-]+$/.test(h)));eq(bad,[],`${r}: rutas que no son nombres simples`)}
+   const bad=await page.evaluate(()=>[...document.querySelectorAll('#view a[href^="#"]')].map(a=>a.getAttribute('href')).filter(h=>!/^#[\w-]+(\.[a-z]+)?$/.test(h)));eq(bad,[],`${r}: rutas que no son nombres simples`)}
   eq(errs,[],`errores de consola a ${w}px`);await ctx.close()}},
 async 'todos los módulos: cada paso abre sin errores, sin fórmulas rotas y sin desborde a 380 px'(){
  const a=await open();await a.go('cursos');const ids=[];
@@ -111,8 +111,8 @@ async 'diagnóstico: resultado por módulo y efecto en el plan'(){
  ok(await page.$('.rev'),'revisión al terminar');eq(errs,[],'errores');await ctx.close()},
 async 'plan: determinista, cambia con las horas y avisa si no alcanza'(){
  // lunes fijo: el domingo es día libre y no hay tareas que pulsar
- const{ctx,page,errs,go,S}=await open({at:'2026-12-28T15:00:00Z'});await go('plan');const wk=()=>page.$eval('.wk',e=>e.textContent);const a=await wk();await page.reload();await page.waitForSelector('.wk');eq(await wk(),a,'el mismo plan al recargar');
- ok((await page.$$('.wk article')).length===7,'semana de 7 días');eq(await page.inputValue('#pt'),'2027-05-10','fecha estimada del término');ok(/estimada/i.test(await page.textContent('#pth')),'la fecha dice que es estimada');
+ const{ctx,page,errs,go,S}=await open({at:'2027-01-04T15:00:00Z'});await go('plan');const wk=()=>page.$eval('.wk',e=>e.textContent);const a=await wk();await page.reload();await page.waitForSelector('.wk');eq(await wk(),a,'el mismo plan al recargar');
+ ok((await page.$$('.wk article')).length===7,'semana de 7 días');eq(await page.inputValue('#pt'),'2027-05-10','fecha de inicio del término');ok(/calendario académico/i.test(await page.textContent('#pth')),'la fecha dice de dónde sale');
  await page.fill('#ph','2');await page.dispatchEvent('#ph','change');await page.waitForSelector('#puse');ok(/no llegas/.test(await page.textContent('.note.warn')),'avisa que no alcanza');
  await page.click('#puse');const h=(await S()).plan.h;ok(h>2,'usa las horas necesarias: '+h);ok(/Vas a tiempo/.test(await page.textContent('#view')),'con esas horas alcanza');
  await page.fill('#ph',String(h-1));await page.dispatchEvent('#ph','change');await page.waitForSelector('#puse');ok(true,'una hora menos ya no alcanza');
@@ -121,6 +121,23 @@ async 'plan: determinista, cambia con las horas y avisa si no alcanza'(){
  await page.fill('#ph','11');await page.dispatchEvent('#ph','change');await go('inicio');const first=await page.$('.today a[data-m]');const id=await first.getAttribute('data-m');await first.click();await page.waitForSelector('#sn');
  const bits=(await S()).today.t.find(t=>t.id===id).bits;for(let b=0;b<9;b++)if(bits>>b&1&&b<8){await page.click(`.steps [data-b="${b}"]`);await page.click('#sn')}
  await go('inicio');ok(await page.$eval(`.today a[data-m="${id}"]`,e=>e.closest('li').classList.contains('done')),'la tarea de hoy queda hecha');eq(errs,[],'errores');await ctx.close()},
+async 'programa: 18 semanas, guía con nota, texto, cierre y plan conectado'(){
+ const{ctx,page,errs,go,S}=await open({at:'2027-01-04T15:00:00Z'});await go('programa');eq((await page.$$('.pw li')).length,18,'semanas');ok(/4 ene al 10 ene/.test(await page.textContent('.pw li:first-child')),'la semana 1 empieza el 4 de enero');ok(/3 may al 9 may/.test(await page.textContent('#semana-18, a[href="#semana-18"]')),'la 18 termina el 9 de mayo');
+ const [dl]=await Promise.all([page.waitForEvent('download'),page.click('#ics')]);const ics=fs.readFileSync(await dl.path(),'utf8');eq((ics.match(/BEGIN:VEVENT/g)||[]).length,18,'eventos del calendario');ok(/DTSTART;VALUE=DATE:20270104\r\nDTEND;VALUE=DATE:20270111/.test(ics),'fechas del calendario');ok(ics.split('\r\n').every(l=>Buffer.byteLength(l)<=75),'líneas del calendario');
+ await go('semana-1');await page.click('#wt-guia');ok(/semana-1\.guia$/.test(page.url()),'la pestaña queda en la dirección');ok(await page.$('#gs-g-0[hidden]'),'la solución empieza oculta');
+ for(let j=0;j<3;j++){await page.click(`#gv-g-${j}`);await page.click(`[data-gp="g-${j}"][data-p="8"]`)}ok(/24 de 60/.test(await page.textContent('#gt-g')),'suma de la guía');eq((await S()).gp['w1.2'],8,'guarda los puntos');
+ await page.click('#wt-proyecto');await page.click('[data-chk="w1-p0"]');await page.click('#wt-texto');await page.fill('#wt','one two three');await page.click('#wt-cierre');eq((await S()).notes.w1,'one two three','guarda el texto al salir');ok(/llevas 24 de 60/.test(await page.textContent('#view')),'el cierre ve la guía');
+ await page.focus('#wt-cierre');await page.keyboard.press('ArrowRight');ok(await page.evaluate(()=>document.activeElement.id==='wt-resumen'),'flechas entre pestañas');
+ await go('programa');ok(/80%/.test(await page.textContent('.bol')),'la nota sale de la guía');
+ // lo hecho sale del plan, y la versión esencial quita proyecto y texto
+ await go('plan');const all=async()=>{const t=[];for(;;){t.push(await page.textContent('.wk'));if(t.length>1)break;await page.click('#pwn')}return t.join(' ')};let t=await all();ok(!/Semana 1Guía, problemas 1 a 3/.test(t)&&!/Semana 1Proyecto, paso 1/.test(t),'no repite lo hecho');ok(/Semana 1Guía, problemas 4 a 6/.test(t)&&/Semana 1Proyecto, paso 2/.test(t),'agenda lo que falta');
+ await go('programa');await page.click('[data-lite="1"]');await go('plan');t=await all();ok(!/Proyecto, paso/.test(t)&&/Guía, problemas/.test(t),'versión esencial');
+ eq(errs,[],'errores');await ctx.close()},
+async 'programa: todas las semanas y pestañas, sin fórmulas rotas ni desborde a 380 px'(){
+ const{ctx,page,errs,go}=await open({w:380});const bad=[];await go('semana-1');for(let i=1;i<=18;i++)for(const k of['resumen','tutor','guia','proyecto','texto','cierre']){
+  const r=await page.evaluate(async h=>{location.hash=h;await new Promise(r=>setTimeout(r,20));document.querySelectorAll('[data-gv]').forEach(b=>b.click());document.querySelectorAll('#view details').forEach(d=>d.open=true);const v=document.getElementById('view');return[document.documentElement.scrollWidth-innerWidth,v.querySelectorAll('.katex-error').length,/undefined|NaN|\\\(/.test(v.innerText),document.title]},`semana-${i}.${k}`);
+  if(r[0]>0||r[1]||r[2]||!r[3].startsWith('Semana '+i+':'))bad.push([i,k,r])}
+ eq(bad,[],'semanas con problemas');eq(errs,[],'errores');await ctx.close()},
 async 'búsqueda: atajo "/", resultados y salto al paso'(){
  const{ctx,page,errs,go,S}=await open();await go('cursos');await page.keyboard.press('/');await page.waitForSelector('#sq');ok(await page.evaluate(()=>document.activeElement.id==='sq'),'el atajo enfoca la búsqueda');
  await page.keyboard.type('squeeze');await page.waitForSelector('.sres a');const tags=await page.$$eval('.sres .tag',a=>a.map(x=>x.textContent.split(' · ')[0]));ok(tags.length>=3,'resultados: '+tags.length);
